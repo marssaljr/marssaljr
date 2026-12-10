@@ -9,7 +9,7 @@ Based in Brazil · Open to Remote Opportunities
 
 **Core Technologies**
 
-React · Next.js · TypeScript · JavaScript · Node.js · NestJS · Python · Django · Google Cloud Platform
+Kotlin · React · Next.js · TypeScript · JavaScript · Node.js · NestJS · Python · Django · Google Cloud Platform
 
 **Areas of Experience**
 - Frontend and full-stack web application development
