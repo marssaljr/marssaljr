@@ -53,8 +53,8 @@ More projects are available in my repositories.
 
 ## Technologies
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS  
-**Backend:** Node.js, NestJS, Python, Django, FastAPI, Flask  
+**Frontend:** Kotlin, React, Next.js, TypeScript, Tailwind CSS  
+**Backend:** Kotlin, SpringBoot, Node.js, NestJS, Python, Django, FastAPI, Flask  
 **Data & Visualization:** BigQuery, Recharts, Looker Studio, Leaflet  
 **Cloud & Infrastructure:** GCP, Terraform, Docker, CI/CD  
 **Real-Time Systems:** Socket.IO, WebSockets  
